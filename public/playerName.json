@@ -1,0 +1,110 @@
+[
+  {
+    "playerName": "Shakib Al Hasan",
+    "image": "https://i.ibb.co/wNvshsKy/Sakib.jpg",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 9.5,
+    "soldPrice": 150000,
+    "team": "Dhaka Dominators"
+  },
+  {
+    "playerName": "Tamim Iqbal",
+    "image": "https://i.ibb.co/6Rn3zw0R/tamim.jpg",
+    "country": "Bangladesh",
+    "role": "Batsman",
+    "rating": 8.8,
+    "soldPrice": 120000,
+    "team": "Chattogram Challengers"
+  },
+  {
+    "playerName": "Andre Russell",
+    "image": "https://i.ibb.co/qLMSR0tG/andre.jpg",
+    "country": "West Indies",
+    "role": "All-Rounder",
+    "rating": 9.3,
+    "soldPrice": 250000,
+    "team": "Comilla Victorians"
+  },
+  {
+    "playerName": "Rashid Khan",
+    "image": "https://i.ibb.co/RTZKD2zh/rashed.jpg",
+    "country": "Afghanistan",
+    "role": "Bowler",
+    "rating": 9.2,
+    "soldPrice": 200000,
+    "team": "Fortune Barishal"
+  },
+  {
+    "playerName": "Liton Das",
+    "image": "https://i.ibb.co/svM805sR/liton.jpg",
+    "country": "Bangladesh",
+    "role": "Wicketkeeper-Batsman",
+    "rating": 8.5,
+    "soldPrice": 95000,
+    "team": "Khulna Tigers"
+  },
+  {
+    "playerName": "Faf du Plessis",
+    "image": "https://i.ibb.co/LhY9Xk1T/Faf.jpg",
+    "country": "South Africa",
+    "role": "Batsman",
+    "rating": 8.9,
+    "soldPrice": 180000,
+    "team": "Sylhet Strikers"
+  },
+  {
+    "playerName": "Mustafizur Rahman",
+    "image": "https://i.ibb.co/QjMFFBvZ/mustafiz.jpg",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 8.7,
+    "soldPrice": 130000,
+    "team": "Rangpur Riders"
+  },
+  {
+    "playerName": "Sunil Narine",
+    "image": "https://i.ibb.co/gFfh1VYR/sunil.jpg",
+    "country": "West Indies",
+    "role": "All-Rounder",
+    "rating": 9.0,
+    "soldPrice": 210000,
+    "team": "Dhaka Dominators"
+  },
+  {
+    "playerName": "Mahmudullah",
+    "image": "https://i.ibb.co/1YKTW9xX/mahmudullah.jpg",
+    "country": "Bangladesh",
+    "role": "All-Rounder",
+    "rating": 8.6,
+    "soldPrice": 110000,
+    "team": "Khulna Tigers"
+  },
+  {
+    "playerName": "David Miller",
+    "image": "https://i.ibb.co/zhC1wjm8/david.jpg",
+    "country": "South Africa",
+    "role": "Batsman",
+    "rating": 8.9,
+    "soldPrice": 175000,
+    "team": "Comilla Victorians"
+  },
+  {
+    "playerName": "Taskin Ahmed",
+    "image": "https://i.ibb.co/7xhskKdZ/taskin.jpg",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "rating": 8.4,
+    "soldPrice": 105000,
+    "team": "Sylhet Strikers"
+  },
+  {
+    "playerName": "Mohammad Nabi",
+    "image": "https://i.ibb.co/JRgDDn7g/Nabi.jpg",
+    "country": "Afghanistan",
+    "role": "All-Rounder",
+    "rating": 8.8,
+    "soldPrice": 160000,
+    "team": "Fortune Barishal"
+  }
+]
